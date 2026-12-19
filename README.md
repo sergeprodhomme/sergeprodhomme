@@ -63,11 +63,6 @@ Application Java en ligne de commande qui vérifie ses arguments puis produit un
 
 `Java 17` `Maven` `Docker`
 
-### 🎭 Apprentissage pytest-Playwright
-Petit projet qui enregistre en PDF des offres d'emploi en ligne : lecture des données structurées `JobPosting` (JSON-LD), sélecteurs de secours, nommage automatique des fichiers. Prochaine étape : un parcours de candidature automatisé de bout en bout.
-
-`Python` `pytest` `Playwright`
-
 ### 🛠️ [CraftOps Mini Webapp](https://github.com/sergeprodhomme/craftops)
 Espace de travail léger pour préparer et valider un projet : user stories, scénarios BDD *Given / When / Then*, checklist TDD, état des conteneurs Docker et suivi des tests de sécurité.
 
