@@ -1,6 +1,6 @@
 # Bonjour, je suis Serge Prod’homme 👋
 
-### Ingénieur en test logiciel · QA & automatisation des tests · Dispositifs médicaux
+### Ingénieur en test logiciel - QA & automatisation des tests - Dispositifs médicaux
 
 > J'ai été ingénieur test et qualité logicielle durant **7,5 ans**, surtout dans la santé et les dispositifs médicaux réglementés (ISO 13485, ISO 14971, 21 CFR FDA, classe II).
 > J'écris des cahiers de tests, j'automatise des campagnes (Selenium, TestComplete, Cucumber, pytest, Playwright) et je tiens la traçabilité exigences → tests → anomalies jusqu'aux audits.
