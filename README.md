@@ -1,4 +1,4 @@
-# Bonjour, je suis Serge Prod’homme 👋
+# Bonjour,
 
 ### Ingénieur en test logiciel - QA & automatisation des tests - Dispositifs médicaux
 
