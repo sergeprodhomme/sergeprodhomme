@@ -49,7 +49,7 @@ Entre 2019 et 2026, j'ai enseigné les mathématiques et la physique-chimie au c
 
 ## 🚀 Projets en cours
 
-### 🩺 Free Medical Knowledge (depuis novembre 2026)
+### 🩺 Free Medical Knowledge - version bêta (depuis novembre 2026)
 Plateforme web où des médecins publient et vendent des études relues par leurs pairs, avec rémunération des auteurs et des relecteurs. J'y applique la gestion de projet (note de cadrage, feuille de route par jalons) et une démarche *shift left* (ISTQB v4) :
 - critères d'acceptation écrits avant le code ;
 - analyse statique et scans de sécurité dans GitHub Actions ;
