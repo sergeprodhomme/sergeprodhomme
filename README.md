@@ -29,10 +29,9 @@
 
 | Période | Entreprise | Rôle |
 |---|---|---|
-| 2018 | **Lucca** | Ingénieur Qualité et Automatisation : tests d'API avec Postman, tests automatisés TestComplete en Python, campagnes lancées par Jenkins, recette hebdomadaire |
-| 2018 | **Merck Millipore** | Ingénieur Validation : validation des logiciels embarqués de purification de l'eau, traçabilité avec DOORS |
-| 2017 | **Carestream Dental** | Ingénieur Tests et Vérification : imagerie médicale, scénarios Gherkin / CucumberJS, matrices de traçabilité, dossiers pour audits FDA et GMED, animation de la communauté agile des testeurs |
-| 2016 – 2017 | **Echosens** | Ingénieur Tests et Vérification : dispositifs médicaux embarqués et cloud, automatisation TestComplete, tests d'intrusion en réseau isolé |
+| 2021-2026 | **Education nationale** | Professeur de physique-chimie puis de mathématiques |
+| 2018 | **Lucca** | Ingénieur Qualité et Automatisation : tests d'API avec Postman, tests automatisés TestComplete en Python, campagnes lancées par Jenkins, recette 
+| 2017 – 2018 | **LR Technologies** | Missions de conseil <br /> Ingénieur Tests et Vérification : dispositifs médicaux embarqués et cloud, automatisation TestComplete, tests d'intrusion en réseau isolé <br /> Ingénieur Tests et Vérification : imagerie médicale, scénarios Gherkin / CucumberJS, matrices de traçabilité, dossiers pour audits FDA et GMED, animation de la communauté agile des testeurs <br /> Ingénieur Validation : validation des logiciels embarqués de purification de l'eau, traçabilité avec DOORS |
 | 2014 – 2016 | **Santech** | Responsable Qualité : 5 applications web et mobiles d'e-santé (dont Tabac info service), tests Selenium, déploiements Jenkins, encadrement d'un testeur, audits Lean et CAPA |
 | 2013 – 2014 | **Koom** | Consultant : développement Java piloté par les tests (JUnit), tests d'intégration Selenium (BDD), Oracle |
 | 2011 – 2013 | **Netapsys** | Consultant développement, tests et validation : validation ISO 13485 / FDA chez Capsule Technologie (HL7), qualité logicielle en Scrum chez Degrémont (un tiers de temps de recette gagné) |
@@ -42,6 +41,8 @@ Entre 2019 et 2026, j'ai enseigné les mathématiques et la physique-chimie au c
 ### 🎓 Formation
 
 - **2026** : Certification ISTQB Fondation (GASQ, CFTL)
+- **2024** : CAPES de Mathématiques
+- **2021** : CAPES de Physique-Chimie
 - **2010** : Mastère Spécialisé en médecine, imagerie et pharmacologie, CentraleSupélec
 - **2009** : Ingénieur en biomédical et Master Imagerie et Robotique médicales, Télécom Physique Strasbourg
 
