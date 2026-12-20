@@ -1,4 +1,4 @@
-# Bonjour, je suis Serge Prod'homme 👋
+# Bonjour, je suis Serge Prod'homme
 
 ### Ingénieur en test logiciel - QA & automatisation des tests - Dispositifs médicaux
 
@@ -49,7 +49,7 @@ Entre 2019 et 2026, j'ai enseigné les mathématiques et la physique-chimie au c
 
 ## 🚀 Projets en cours
 
-### 🩺 Free Medical Knowledge (depuis novembre 2026)
+### 🩺 Free Medical Knowledge - version bêta (depuis novembre 2026)
 Plateforme web où des médecins publient et vendent des études relues par leurs pairs, avec rémunération des auteurs et des relecteurs. J'y applique la gestion de projet (note de cadrage, feuille de route par jalons) et une démarche *shift left* (ISTQB v4) :
 - critères d'acceptation écrits avant le code ;
 - analyse statique et scans de sécurité dans GitHub Actions ;
@@ -62,11 +62,6 @@ Plateforme web où des médecins publient et vendent des études relues par leur
 Application Java en ligne de commande qui vérifie ses arguments puis produit une affiche A4 en PDF présentant un défi de développement durable. Livrée en JAR autonome et en image Docker.
 
 `Java 17` `Maven` `Docker`
-
-### 🎭 Apprentissage pytest-Playwright
-Petit projet qui enregistre en PDF des offres d'emploi en ligne : lecture des données structurées `JobPosting` (JSON-LD), sélecteurs de secours, nommage automatique des fichiers. Prochaine étape : un parcours de candidature automatisé de bout en bout.
-
-`Python` `pytest` `Playwright`
 
 ### 🛠️ [CraftOps Mini Webapp](https://github.com/sergeprodhomme/craftops)
 Espace de travail léger pour préparer et valider un projet : user stories, scénarios BDD *Given / When / Then*, checklist TDD, état des conteneurs Docker et suivi des tests de sécurité.
