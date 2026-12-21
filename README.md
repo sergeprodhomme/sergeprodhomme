@@ -3,10 +3,10 @@
 ### Ingénieur en test logiciel - QA & automatisation des tests - Dispositifs médicaux
 
 > J'ai été ingénieur test et qualité logicielle durant **7,5 ans**, surtout dans la santé et les dispositifs médicaux réglementés (ISO 13485, ISO 14971, 21 CFR FDA, classe II).
-> J'écris des cahiers de tests, j'automatise des campagnes (Selenium, TestComplete, Cucumber, pytest, Playwright) et je tiens la traçabilité exigences → tests → anomalies jusqu'aux audits.
+> J'écris des cahiers de tests, j'automatise des campagnes (Selenium, TestComplete, Cucumber, pytest, Playwright) et je tiens la traçabilité exigences - tests - anomalies jusqu'aux audits.
 > Certifié **ISTQB Fondation (2026)**, je reviens au test logiciel avec une démarche *shift left* : les critères d'acceptation et les tests sont écrits avant le code.
 
-📍 Paris et Île-de-France (75, 92, 94, 77) · 💼 CDI ou freelance · ✅ Disponible immédiatement
+📍 Paris et Île-de-France (75, 92, 94, 77) - 💼 CDI ou freelance - ✅ Disponible immédiatement
 
 ---
 
@@ -30,11 +30,11 @@
 | Période | Entreprise | Rôle |
 |---|---|---|
 | 2021-2026 | **Education nationale** | Professeur de physique-chimie puis de mathématiques |
-| 2018 | **Lucca** | Ingénieur Qualité et Automatisation : tests d'API avec Postman, tests automatisés TestComplete en Python, campagnes lancées par Jenkins, recette 
-| 2017 – 2018 | **LR Technologies** | Missions de conseil <br /> Ingénieur Tests et Vérification : dispositifs médicaux embarqués et cloud, automatisation TestComplete, tests d'intrusion en réseau isolé <br /> Ingénieur Tests et Vérification : imagerie médicale, scénarios Gherkin / CucumberJS, matrices de traçabilité, dossiers pour audits FDA et GMED, animation de la communauté agile des testeurs <br /> Ingénieur Validation : validation des logiciels embarqués de purification de l'eau, traçabilité avec DOORS |
-| 2014 – 2016 | **Santech** | Responsable Qualité : 5 applications web et mobiles d'e-santé (dont Tabac info service), tests Selenium, déploiements Jenkins, encadrement d'un testeur, audits Lean et CAPA |
-| 2013 – 2014 | **Koom** | Consultant : développement Java piloté par les tests (JUnit), tests d'intégration Selenium (BDD), Oracle |
-| 2011 – 2013 | **Netapsys** | Consultant développement, tests et validation : validation ISO 13485 / FDA chez Capsule Technologie (HL7), qualité logicielle en Scrum chez Degrémont (un tiers de temps de recette gagné) |
+| 2018 | **Lucca** | Ingénieur Qualité et Automatisation : tests d'API avec Postman, tests automatisés TestComplete en Python, campagnes lancées par Jenkins, recette hebdomadaire |
+| 2017 - 2018 | **LR Technologies** | Missions de conseil <br /> Ingénieur Tests et Vérification : dispositifs médicaux embarqués et cloud, automatisation TestComplete, tests d'intrusion en réseau isolé <br /> Ingénieur Tests et Vérification : imagerie médicale, scénarios Gherkin / CucumberJS, matrices de traçabilité, dossiers pour audits FDA et GMED, animation de la communauté agile des testeurs <br /> Ingénieur Validation : validation des logiciels embarqués de purification de l'eau, traçabilité avec DOORS |
+| 2014 - 2016 | **Santech** | Responsable Qualité : 5 applications web et mobiles d'e-santé (dont Tabac info service), tests Selenium, déploiements Jenkins, encadrement d'un testeur, audits Lean et CAPA |
+| 2013 - 2014 | **Koom** | Consultant : développement Java piloté par les tests (JUnit), tests d'intégration Selenium (BDD), Oracle |
+| 2011 - 2013 | **Netapsys** | Consultant développement, tests et validation : validation ISO 13485 / FDA chez Capsule Technologie (HL7), qualité logicielle en Scrum chez Degrémont (un tiers de temps de recette gagné) |
 
 Entre 2019 et 2026, j'ai enseigné les mathématiques et la physique-chimie au collège et au lycée. J'en garde le goût d'expliquer clairement, de structurer un apprentissage et d'évaluer par des critères précis.
 
